@@ -1,0 +1,273 @@
+{
+  "timestamp": "2026-03-17T00:46:36.086231",
+  "metrics": {
+    "total_tests": 11,
+    "correct_recognition": 4,
+    "false_negatives": 1,
+    "false_positives": 6,
+    "false_detections": 1,
+    "avg_processing_time_ms": 98.32551262595437,
+    "total_processing_time_ms": 1081.580638885498,
+    "min_processing_time_ms": 40.57002067565918,
+    "max_processing_time_ms": 405.85923194885254,
+    "accuracy": 0.36363636363636365,
+    "precision": 0.4,
+    "recall": 0.8,
+    "f1_score": 0.5333333333333333,
+    "false_detection_rate": 0.09090909090909091
+  },
+  "test_results": [
+    {
+      "image": "1.jpg",
+      "expected_person": "李小璐",
+      "processing_time_ms": 47.303199768066406,
+      "false_detections": 1,
+      "recognized": false,
+      "correct": false,
+      "details": {}
+    },
+    {
+      "image": "2.jpg",
+      "expected_person": "李小璐",
+      "processing_time_ms": 49.11375045776367,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "陌生人",
+        "confidence": 0.7502315640449524,
+        "margin": 0.07831794023513794,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.007831968672125312,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.5071856952700349
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "3.jpg",
+      "expected_person": "李小璐",
+      "processing_time_ms": 45.51339149475098,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "穆泽麟",
+        "confidence": 0.7705014944076538,
+        "margin": 0.07821911573410034,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.002432,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.5015079914127359
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "4.jpg",
+      "expected_person": "李小璐",
+      "processing_time_ms": 59.12280082702637,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "穆泽麟",
+        "confidence": 0.7805190086364746,
+        "margin": 0.06869953870773315,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.050483579551493254,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.3001208923463413
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "5.jpg",
+      "expected_person": "李小璐",
+      "processing_time_ms": 57.627201080322266,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": true,
+      "details": {
+        "recognized_person": "李小璐",
+        "confidence": 0.7495590448379517,
+        "margin": 0.01473081111907959,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.4599654614730956,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.5114727683032219
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "05e93f5483ed59e502e01197b0836911.jpg",
+      "expected_person": "穆泽麟",
+      "processing_time_ms": 107.09619522094727,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": true,
+      "details": {
+        "recognized_person": "穆泽麟",
+        "confidence": 0.9750899076461792,
+        "margin": 0.26250576972961426,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.15699187838400666,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.44745846108781556
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "46eb3956989c7e663980fb2b911bdedb.jpg",
+      "expected_person": "穆泽麟",
+      "processing_time_ms": 405.85923194885254,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "陌生人",
+        "confidence": 0.750496506690979,
+        "margin": 0.006445586681365967,
+        "validation": {
+          "eye_detected": false,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.0,
+          "geometry_valid": false,
+          "boundary_complete": true,
+          "liveness_score": 0.0
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "4d02158d9ada2c255b867d0ff2e49236.jpg",
+      "expected_person": "穆泽麟",
+      "processing_time_ms": 150.57897567749023,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": true,
+      "details": {
+        "recognized_person": "穆泽麟",
+        "confidence": 0.7228633165359497,
+        "margin": 0.001949608325958252,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.03674483161662649,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.24696511618754255
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "1.jpg",
+      "expected_person": "范冰冰",
+      "processing_time_ms": 40.57002067565918,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "陌生人",
+        "confidence": 0.7394711971282959,
+        "margin": 0.004096865653991699,
+        "validation": {
+          "eye_detected": false,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.0,
+          "geometry_valid": false,
+          "boundary_complete": true,
+          "liveness_score": 1.0
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "3.jpg",
+      "expected_person": "范冰冰",
+      "processing_time_ms": 66.88857078552246,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": false,
+      "details": {
+        "recognized_person": "李小璐",
+        "confidence": 0.7410408854484558,
+        "margin": 0.002153456211090088,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.39760561342592593,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 0.3397023206285507
+        },
+        "is_valid": true
+      }
+    },
+    {
+      "image": "4.jpg",
+      "expected_person": "范冰冰",
+      "processing_time_ms": 51.90730094909668,
+      "false_detections": 0,
+      "recognized": true,
+      "correct": true,
+      "details": {
+        "recognized_person": "范冰冰",
+        "confidence": 0.8513187170028687,
+        "margin": 0.05926096439361572,
+        "validation": {
+          "eye_detected": true,
+          "nose_detected": true,
+          "mouth_detected": true,
+          "skin_ratio": 0.5374009107775342,
+          "geometry_valid": true,
+          "boundary_complete": true,
+          "liveness_score": 1.0
+        },
+        "is_valid": true
+      }
+    }
+  ],
+  "system_config": {
+    "feature_dimension": 33,
+    "dynamic_threshold": 0.3671790361404419,
+    "training_classes": 3,
+    "cascade_detectors": [
+      "Haar",
+      "Optional_LBP"
+    ],
+    "recognition_methods": [
+      "Contrastive_Learning",
+      "LBPH_Hybrid"
+    ]
+  }
+}
